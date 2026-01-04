@@ -1,0 +1,177 @@
+2026-01-04T00:09:30.970+0700	ERROR	repository/sales.go:206	Error query update item stock: 	{"error": "ERROR: new row for relation \"items\" violates check constraint \"check_stock\" (SQLSTATE 23514)"}
+2026-01-04T00:09:31.014+0700	ERROR	service/sales.go:73	Error create sales service: 	{"error": "ERROR: new row for relation \"items\" violates check constraint \"check_stock\" (SQLSTATE 23514)"}
+2026-01-04T00:09:31.014+0700	ERROR	handler/sales.go:135	Error handling create sales: 	{"error": "ERROR: new row for relation \"items\" violates check constraint \"check_stock\" (SQLSTATE 23514)"}
+2026-01-04T00:09:31.042+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/sales", "Duration": "781.179ms"}
+2026-01-04T00:12:36.883+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "PUT", "URL": "/api/v1/restock", "Duration": "56.9597ms"}
+2026-01-04T00:12:41.778+0700	ERROR	repository/stock_movement.go:127	Error query restock: 	{"error": "ERROR: null value in column \"recorded_by\" of relation \"stock_movements\" violates not-null constraint (SQLSTATE 23502)"}
+2026-01-04T00:12:41.793+0700	ERROR	service/stock_movement.go:74	Error restock service: 	{"error": "ERROR: null value in column \"recorded_by\" of relation \"stock_movements\" violates not-null constraint (SQLSTATE 23502)"}
+2026-01-04T00:12:41.795+0700	ERROR	handler/stock_movement.go:127	Error handling restock: 	{"error": "ERROR: null value in column \"recorded_by\" of relation \"stock_movements\" violates not-null constraint (SQLSTATE 23502)"}
+2026-01-04T00:12:41.814+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/restock", "Duration": "168.8981ms"}
+2026-01-04T11:01:27.337+0700	ERROR	repository/stock_movement.go:118	Error commit db transaction: 
+2026-01-04T11:01:27.351+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/restock", "Duration": "471.1549ms"}
+2026-01-04T11:01:35.870+0700	ERROR	repository/stock_movement.go:118	Error commit db transaction: 
+2026-01-04T11:01:35.871+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/restock", "Duration": "3.0604ms"}
+2026-01-04T11:01:43.910+0700	ERROR	repository/stock_movement.go:118	Error commit db transaction: 
+2026-01-04T11:01:43.912+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/restock", "Duration": "6.1956ms"}
+2026-01-04T11:01:48.510+0700	ERROR	repository/stock_movement.go:118	Error commit db transaction: 
+2026-01-04T11:01:48.510+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/restock", "Duration": "2.5892ms"}
+2026-01-04T11:01:57.849+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/items?all=true", "Duration": "28.3299ms"}
+2026-01-04T11:02:26.711+0700	ERROR	repository/sales.go:171	Error commit db transaction: 
+2026-01-04T11:02:26.712+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/sales", "Duration": "46.5795ms"}
+2026-01-04T11:03:46.729+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/records", "Duration": "73.1366ms"}
+2026-01-04T11:04:36.972+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/sales?all=true", "Duration": "21.3721ms"}
+2026-01-04T11:16:28.175+0700	ERROR	repository/stock_movement.go:118	Error commit db transaction: 
+2026-01-04T11:16:28.189+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/restock", "Duration": "73.1322ms"}
+2026-01-04T11:16:55.676+0700	ERROR	repository/stock_movement.go:118	Error commit db transaction: 
+2026-01-04T11:16:55.676+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/restock", "Duration": "6.5914ms"}
+2026-01-04T11:17:03.643+0700	ERROR	repository/stock_movement.go:118	Error commit db transaction: 
+2026-01-04T11:17:03.646+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/restock", "Duration": "8.1995ms"}
+2026-01-04T11:17:10.373+0700	ERROR	repository/stock_movement.go:118	Error commit db transaction: 
+2026-01-04T11:17:10.375+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/restock", "Duration": "6.7009ms"}
+2026-01-04T11:29:21.868+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/items?all=true", "Duration": "74.6329ms"}
+2026-01-04T11:29:44.821+0700	ERROR	repository/sales.go:171	Error commit db transaction: 
+2026-01-04T11:29:44.824+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/sales", "Duration": "67.6711ms"}
+2026-01-04T11:29:51.498+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/sales?all=true", "Duration": "9.0243ms"}
+2026-01-04T11:30:22.314+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/items?all=true", "Duration": "12.1991ms"}
+2026-01-04T11:31:00.905+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/sales/1", "Duration": "2.5138ms"}
+2026-01-04T11:35:03.891+0700	ERROR	repository/stock_movement.go:118	Error commit db transaction: 
+2026-01-04T11:35:03.892+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/adjustment", "Duration": "12.3102ms"}
+2026-01-04T11:35:26.518+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/items?all=true", "Duration": "1.3258ms"}
+2026-01-04T17:32:31.234+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/sales?page=1&limit=1", "Duration": "231.8725ms"}
+2026-01-04T17:32:56.393+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/sales?page=1&limit=2", "Duration": "14.3766ms"}
+2026-01-04T17:40:53.828+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/sales", "Duration": "133.1301ms"}
+2026-01-04T17:44:33.001+0700	ERROR	repository/stock_movement.go:100	Error query get stock movement by id: 	{"error": "ERROR: missing FROM-clause entry for table \"s\" (SQLSTATE 42P01)"}
+2026-01-04T17:44:33.007+0700	ERROR	service/stock_movement.go:65	Error get stock movement by id service: 	{"error": "ERROR: missing FROM-clause entry for table \"s\" (SQLSTATE 42P01)"}
+2026-01-04T17:44:33.007+0700	ERROR	handler/stock_movement.go:99	Error handling get stock movement by id: 	{"error": "ERROR: missing FROM-clause entry for table \"s\" (SQLSTATE 42P01)"}
+2026-01-04T17:44:33.009+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/records/1", "Duration": "30.1099ms"}
+2026-01-04T17:47:13.436+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/records/1", "Duration": "83.4935ms"}
+2026-01-04T17:48:05.751+0700	ERROR	repository/stock_movement.go:186	Error commit db transaction: 
+2026-01-04T17:48:05.754+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/return", "Duration": "98.6679ms"}
+2026-01-04T17:48:21.618+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/items?all=true", "Duration": "877.9µs"}
+2026-01-04T17:48:32.237+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/items?all=true", "Duration": "795.5µs"}
+2026-01-04T17:49:19.434+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/racks?all=true", "Duration": "1.1624ms"}
+2026-01-04T17:49:38.549+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1//racks?all=true", "Duration": "1.6252ms"}
+2026-01-04T17:49:46.798+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/%20/racks?all=true", "Duration": "551.7µs"}
+2026-01-04T17:50:39.688+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/profile", "Duration": "3.0961ms"}
+2026-01-04T17:51:23.979+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/racks?all=true", "Duration": "985.1µs"}
+2026-01-04T17:54:32.583+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/racks?all=true", "Duration": "76.8941ms"}
+2026-01-04T17:54:44.306+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/categories?all=true", "Duration": "229.6987ms"}
+2026-01-04T18:00:36.509+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/items?all=true", "Duration": "104.9423ms"}
+2026-01-04T18:01:21.800+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/low-stock", "Duration": "47.6468ms"}
+2026-01-04T18:01:40.442+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/low-stock?threshold=10", "Duration": "2.1873ms"}
+2026-01-04T18:02:44.042+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/records?page=1&limit=2", "Duration": "31.8211ms"}
+2026-01-04T18:04:27.900+0700	ERROR	repository/user.go:100	Error query get all users: 	{"error": "expected 2 arguments, got 0"}
+2026-01-04T18:04:27.902+0700	ERROR	service/user.go:37	Error get all users service: 	{"error": "expected 2 arguments, got 0"}
+2026-01-04T18:04:27.904+0700	ERROR	handler/user.go:73	Error handling get users: 	{"error": "expected 2 arguments, got 0"}
+2026-01-04T18:04:27.913+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/users", "Duration": "17.5788ms"}
+2026-01-04T18:05:34.769+0700	ERROR	repository/user.go:110	Error scan user: 	{"error": "number of field descriptions must equal number of destinations, got 4 and 5"}
+2026-01-04T18:05:34.770+0700	ERROR	service/user.go:37	Error get all users service: 	{"error": "number of field descriptions must equal number of destinations, got 4 and 5"}
+2026-01-04T18:05:34.770+0700	ERROR	handler/user.go:73	Error handling get users: 	{"error": "number of field descriptions must equal number of destinations, got 4 and 5"}
+2026-01-04T18:05:34.770+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/users?all=true", "Duration": "28.5961ms"}
+2026-01-04T18:06:49.514+0700	ERROR	repository/user.go:100	Error query get all users: 	{"error": "expected 2 arguments, got 0"}
+2026-01-04T18:06:49.514+0700	ERROR	service/user.go:37	Error get all users service: 	{"error": "expected 2 arguments, got 0"}
+2026-01-04T18:06:49.515+0700	ERROR	handler/user.go:73	Error handling get users: 	{"error": "expected 2 arguments, got 0"}
+2026-01-04T18:06:49.515+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/users", "Duration": "12.2402ms"}
+2026-01-04T19:55:55.898+0700	ERROR	repository/user.go:97	Error query get all users: 	{"error": "expected 2 arguments, got 0"}
+2026-01-04T19:55:55.912+0700	ERROR	service/user.go:37	Error get all users service: 	{"error": "expected 2 arguments, got 0"}
+2026-01-04T19:55:55.913+0700	ERROR	handler/user.go:69	Error handling get users: 	{"error": "expected 2 arguments, got 0"}
+2026-01-04T19:55:55.918+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/users", "Duration": "201.3514ms"}
+2026-01-04T19:57:54.941+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/items", "Duration": "27.9853ms"}
+2026-01-04T19:59:12.072+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/users", "Duration": "262.3863ms"}
+2026-01-04T19:59:53.745+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/users/1", "Duration": "2.9389ms"}
+2026-01-04T20:00:22.289+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/users?all=true", "Duration": "23.6098ms"}
+2026-01-04T20:00:47.328+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/users?page=1&limit=1", "Duration": "1.9867ms"}
+2026-01-04T20:02:30.324+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/users", "Duration": "179.79ms"}
+2026-01-04T20:03:26.438+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "PUT", "URL": "/api/v1/users/1", "Duration": "13.7434ms"}
+2026-01-04T20:04:13.889+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "DELETE", "URL": "/api/v1/users/2", "Duration": "3.7857ms"}
+2026-01-04T20:09:56.557+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/profile", "Duration": "137.2588ms"}
+2026-01-04T20:11:01.188+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "PUT", "URL": "/api/v1/profile", "Duration": "53.6972ms"}
+2026-01-04T20:11:12.400+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/users?all=true", "Duration": "14.7483ms"}
+2026-01-04T20:19:04.353+0700	ERROR	repository/user.go:126	Error query get user by id: 	{"error": "ERROR: cached plan must not change result type (SQLSTATE 0A000)"}
+2026-01-04T20:19:04.379+0700	ERROR	service/user.go:67	Error get user by id service: 	{"error": "ERROR: cached plan must not change result type (SQLSTATE 0A000)"}
+2026-01-04T20:19:04.393+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/users?all=true", "Duration": "88.0106ms"}
+2026-01-04T20:20:27.503+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/users?all=true", "Duration": "155.7675ms"}
+2026-01-04T20:21:43.453+0700	ERROR	handler/user.go:156	Error decode request body to dto user request: 	{"error": "json: cannot unmarshal string into Go value of type dto.UserRequest"}
+2026-01-04T20:21:43.459+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "PUT", "URL": "/api/v1/users/1", "Duration": "20.8704ms"}
+2026-01-04T20:22:10.108+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "PUT", "URL": "/api/v1/users/1", "Duration": "7.3032ms"}
+2026-01-04T20:22:43.810+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/users", "Duration": "1.7985ms"}
+2026-01-04T20:25:49.621+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/report", "Duration": "78.9071ms"}
+2026-01-04T20:34:50.819+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/login", "Duration": "358.4339ms"}
+2026-01-04T20:35:39.755+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/login", "Duration": "171.7437ms"}
+2026-01-04T20:36:21.756+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/categories?all=true", "Duration": "77.2462ms"}
+2026-01-04T20:37:07.431+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/categories?page=1&limit=5", "Duration": "13.0116ms"}
+2026-01-04T20:37:22.189+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/categories/1", "Duration": "16.9609ms"}
+2026-01-04T20:37:46.264+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/categories", "Duration": "37.6885ms"}
+2026-01-04T20:38:28.921+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "PUT", "URL": "/api/v1/categories/10", "Duration": "63.7325ms"}
+2026-01-04T20:38:37.855+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/categories?all=true", "Duration": "1.0075ms"}
+2026-01-04T20:38:59.345+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "DELETE", "URL": "/api/v1/categories/10", "Duration": "5.9351ms"}
+2026-01-04T20:39:19.656+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses?all=true", "Duration": "65.6508ms"}
+2026-01-04T20:39:51.734+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses?page=1&limit=2", "Duration": "14.1582ms"}
+2026-01-04T20:40:18.504+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses/1", "Duration": "80.6674ms"}
+2026-01-04T20:40:55.253+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/warehouses", "Duration": "31.697ms"}
+2026-01-04T20:41:31.082+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "PUT", "URL": "/api/v1/warehouses/4", "Duration": "144.4649ms"}
+2026-01-04T20:41:49.163+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "DELETE", "URL": "/api/v1/warehouses/4", "Duration": "5.5292ms"}
+2026-01-04T20:42:08.343+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/racks?all=true", "Duration": "24.6142ms"}
+2026-01-04T20:42:37.660+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/racks?page=1&limit=5", "Duration": "32.8016ms"}
+2026-01-04T20:42:55.986+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/racks?page=2&limit=5", "Duration": "2.2989ms"}
+2026-01-04T20:43:15.097+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/racks/1", "Duration": "19.0281ms"}
+2026-01-04T20:44:00.179+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/racks", "Duration": "64.5584ms"}
+2026-01-04T20:44:39.678+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "PUT", "URL": "/api/v1/racks/7", "Duration": "12.548ms"}
+2026-01-04T20:45:02.174+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "DELETE", "URL": "/api/v1/racks/7", "Duration": "30.6838ms"}
+2026-01-04T20:45:25.429+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/items?all=true", "Duration": "47.6927ms"}
+2026-01-04T20:45:51.225+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/items?page=1&limit=2", "Duration": "5.4869ms"}
+2026-01-04T20:46:44.939+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/items/1", "Duration": "10.3555ms"}
+2026-01-04T20:47:39.187+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/items", "Duration": "225.093ms"}
+2026-01-04T20:48:25.709+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "PUT", "URL": "/api/v1/items/5", "Duration": "200.4249ms"}
+2026-01-04T20:48:53.752+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "DELETE", "URL": "/api/v1/items/5", "Duration": "4.2851ms"}
+2026-01-04T20:49:26.696+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/low-stock", "Duration": "50.532ms"}
+2026-01-04T20:50:02.288+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/low-stock?threshold=10", "Duration": "30.9238ms"}
+2026-01-04T20:50:41.151+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/sales", "Duration": "72.9353ms"}
+2026-01-04T20:52:02.271+0700	ERROR	repository/sales.go:164	Error commit db transaction: 
+2026-01-04T20:52:02.276+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/sales", "Duration": "157.241ms"}
+2026-01-04T20:52:29.695+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/sales/2", "Duration": "8.0613ms"}
+2026-01-04T20:53:24.204+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/records", "Duration": "53.572ms"}
+2026-01-04T20:53:37.304+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/records?all=true", "Duration": "9.6029ms"}
+2026-01-04T20:54:34.907+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/records?page=1", "Duration": "102.2001ms"}
+2026-01-04T20:55:10.778+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/records/1", "Duration": "13.4244ms"}
+2026-01-04T20:56:12.945+0700	ERROR	repository/stock_movement.go:118	Error commit db transaction: 
+2026-01-04T20:56:12.948+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/restock", "Duration": "71.95ms"}
+2026-01-04T20:56:47.792+0700	ERROR	repository/stock_movement.go:152	Error commit db transaction: 
+2026-01-04T20:56:47.799+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/adjustment", "Duration": "31.8126ms"}
+2026-01-04T20:57:26.771+0700	ERROR	repository/stock_movement.go:186	Error commit db transaction: 
+2026-01-04T20:57:26.783+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/return", "Duration": "46.0441ms"}
+2026-01-04T20:57:41.043+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/records?all=true", "Duration": "7.6678ms"}
+2026-01-04T20:58:38.280+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/users?all=true", "Duration": "49.9938ms"}
+2026-01-04T20:59:21.977+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/users?page=1&limit=2", "Duration": "46.919ms"}
+2026-01-04T20:59:50.784+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/users/1", "Duration": "7.6547ms"}
+2026-01-04T21:00:47.129+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/users", "Duration": "284.8553ms"}
+2026-01-04T21:01:03.367+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/users?all=true", "Duration": "4.0018ms"}
+2026-01-04T21:01:41.040+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "PUT", "URL": "/api/v1/users/1", "Duration": "21.1616ms"}
+2026-01-04T21:02:13.398+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "DELETE", "URL": "/api/v1/users/4", "Duration": "8.4066ms"}
+2026-01-04T21:02:37.930+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/profile", "Duration": "722.4µs"}
+2026-01-04T21:03:19.232+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "PUT", "URL": "/api/v1/profile", "Duration": "84.6117ms"}
+2026-01-04T21:03:48.616+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/report", "Duration": "117.6969ms"}
+2026-01-04T21:04:44.037+0700	ERROR	service/auth.go:40	Error find user by email: 	{"error": "no rows in result set"}
+2026-01-04T21:04:44.042+0700	ERROR	handler/auth.go:47	Error handling login user: 	{"error": "no rows in result set"}
+2026-01-04T21:04:44.044+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/login", "Duration": "16.6025ms"}
+2026-01-04T21:04:51.396+0700	ERROR	service/auth.go:40	Error find user by email: 	{"error": "no rows in result set"}
+2026-01-04T21:04:51.405+0700	ERROR	handler/auth.go:47	Error handling login user: 	{"error": "no rows in result set"}
+2026-01-04T21:04:51.406+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/login", "Duration": "21.4221ms"}
+2026-01-04T21:05:01.027+0700	ERROR	service/auth.go:40	Error find user by email: 	{"error": "no rows in result set"}
+2026-01-04T21:05:01.028+0700	ERROR	handler/auth.go:47	Error handling login user: 	{"error": "no rows in result set"}
+2026-01-04T21:05:01.029+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/login", "Duration": "3.0296ms"}
+2026-01-04T21:05:11.647+0700	ERROR	service/auth.go:40	Error find user by email: 	{"error": "no rows in result set"}
+2026-01-04T21:05:11.647+0700	ERROR	handler/auth.go:47	Error handling login user: 	{"error": "no rows in result set"}
+2026-01-04T21:05:11.648+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/login", "Duration": "12.2635ms"}
+2026-01-04T21:05:24.725+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/users?all=true", "Duration": "45.0005ms"}
+2026-01-04T21:06:04.207+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/login", "Duration": "292.4319ms"}
+2026-01-04T21:06:52.852+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/users", "Duration": "6.8519ms"}
+2026-01-04T21:07:25.068+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "PUT", "URL": "/api/v1/users/2", "Duration": "15.5864ms"}
+2026-01-04T21:07:47.790+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "DELETE", "URL": "/api/v1/users/2", "Duration": "1.68ms"}
+2026-01-04T21:27:57.048+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/records?type=in", "Duration": "185.8916ms"}
+2026-01-04T21:28:34.967+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/records?type=out", "Duration": "14.3169ms"}
+2026-01-04T21:30:04.575+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/logout", "Duration": "35.9789ms"}
+2026-01-04T21:30:12.243+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/categories?all=true", "Duration": "9.0103ms"}
+2026-01-04T21:30:27.154+0700	ERROR	repository/session.go:55	Error query validate token: 	{"error": "no rows in result set"}
+2026-01-04T21:30:27.158+0700	ERROR	service/auth.go:107	Error validate token service: 	{"error": "no rows in result set"}
+2026-01-04T21:30:27.158+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/users?all=true", "Duration": "4.6189ms"}

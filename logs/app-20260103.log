@@ -1,0 +1,90 @@
+2026-01-03T22:34:37.125+0700	ERROR	repository/session.go:55	Error query validate token: 	{"error": "no rows in result set"}
+2026-01-03T22:34:37.142+0700	ERROR	service/auth.go:106	Error validate token service: 	{"error": "no rows in result set"}
+2026-01-03T22:34:37.197+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/categories?all=true", "Duration": "225.3712ms"}
+2026-01-03T22:34:56.008+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/login", "Duration": "301.1263ms"}
+2026-01-03T22:35:38.158+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/categories?all=true", "Duration": "67.2966ms"}
+2026-01-03T22:37:00.117+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/categories?page=1&limit=1", "Duration": "20.8708ms"}
+2026-01-03T22:37:17.557+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "DELETE", "URL": "/api/v1/categories/1", "Duration": "8.2086ms"}
+2026-01-03T22:39:27.116+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/categories", "Duration": "76.4413ms"}
+2026-01-03T22:40:00.241+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/categories", "Duration": "11.1743ms"}
+2026-01-03T22:40:34.728+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/categories", "Duration": "21.5429ms"}
+2026-01-03T22:40:58.365+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/categories", "Duration": "4.6006ms"}
+2026-01-03T22:41:29.385+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/categories?all=true", "Duration": "49.0074ms"}
+2026-01-03T22:41:44.832+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "PUT", "URL": "/api/v1/categories/3", "Duration": "10.6668ms"}
+2026-01-03T22:43:00.670+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/categories", "Duration": "4.0017ms"}
+2026-01-03T22:43:23.436+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/categories", "Duration": "10.7908ms"}
+2026-01-03T22:43:37.120+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/categories", "Duration": "3.444ms"}
+2026-01-03T22:44:03.944+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/categories", "Duration": "6.9742ms"}
+2026-01-03T22:45:23.785+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses?all=true", "Duration": "52.6386ms"}
+2026-01-03T22:46:21.629+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses?all=true", "Duration": "16.5369ms"}
+2026-01-03T22:47:42.250+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/racks?all=true", "Duration": "9.4119ms"}
+2026-01-03T22:49:20.148+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/categories?page=1&limit=5", "Duration": "51.7469ms"}
+2026-01-03T22:49:46.496+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/racks?page=1&limit=5", "Duration": "10.6315ms"}
+2026-01-03T22:50:21.103+0700	ERROR	repository/rack.go:86	Error not found rack: 	{"error": "no rows in result set"}
+2026-01-03T22:50:21.109+0700	ERROR	service/rack.go:65	Error get rack by id service: 	{"error": "rack not found"}
+2026-01-03T22:50:21.113+0700	ERROR	handler/rack.go:84	Error rack not found: 	{"error": "rack not found"}
+2026-01-03T22:50:21.120+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/racks/1", "Duration": "25.1163ms"}
+2026-01-03T22:51:37.544+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses?all=true", "Duration": "7.1723ms"}
+2026-01-03T22:52:23.469+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/racks", "Duration": "55.9236ms"}
+2026-01-03T22:52:37.234+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/racks", "Duration": "3.1555ms"}
+2026-01-03T22:53:11.564+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/racks", "Duration": "21.824ms"}
+2026-01-03T22:53:19.272+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/racks", "Duration": "6.6739ms"}
+2026-01-03T22:53:30.153+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/racks", "Duration": "30.695ms"}
+2026-01-03T22:53:36.110+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/racks", "Duration": "33.9853ms"}
+2026-01-03T22:53:45.390+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/racks?page=1&limit=5", "Duration": "1.9947ms"}
+2026-01-03T22:56:08.451+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "PUT", "URL": "/api/v1/racks/1", "Duration": "20.3458ms"}
+2026-01-03T22:56:13.901+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "PUT", "URL": "/api/v1/racks/1", "Duration": "12.9682ms"}
+2026-01-03T22:56:51.947+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "DELETE", "URL": "/api/v1/racks/1", "Duration": "2.9975ms"}
+2026-01-03T22:57:17.203+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/racks?all=true", "Duration": "28.1318ms"}
+2026-01-03T22:57:40.087+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/racks?all=true", "Duration": "1.671ms"}
+2026-01-03T22:59:52.589+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/items", "Duration": "6.8201ms"}
+2026-01-03T23:08:33.386+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/items", "Duration": "203.0884ms"}
+2026-01-03T23:10:57.886+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/categories?all=true", "Duration": "38.6967ms"}
+2026-01-03T23:11:43.601+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/items", "Duration": "13.1104ms"}
+2026-01-03T23:14:04.173+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/items", "Duration": "221.6805ms"}
+2026-01-03T23:15:38.519+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/items", "Duration": "29.1779ms"}
+2026-01-03T23:16:48.243+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/items", "Duration": "5.3357ms"}
+2026-01-03T23:17:56.286+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/items", "Duration": "18.127ms"}
+2026-01-03T23:18:45.847+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/items?all=true", "Duration": "30.5401ms"}
+2026-01-03T23:19:17.908+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "PUT", "URL": "/api/v1/items/3", "Duration": "11.0231ms"}
+2026-01-03T23:20:33.066+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "PUT", "URL": "/api/v1/items/3", "Duration": "42.3588ms"}
+2026-01-03T23:22:16.912+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "DELETE", "URL": "/api/v1/items/1", "Duration": "15.6708ms"}
+2026-01-03T23:22:28.590+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/racks?all=true", "Duration": "36.5677ms"}
+2026-01-03T23:22:39.659+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/items?all=true", "Duration": "5.3052ms"}
+2026-01-03T23:23:07.696+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/items?all=true", "Duration": "15.0632ms"}
+2026-01-03T23:23:22.982+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/items?page=1&limit=2", "Duration": "2.3066ms"}
+2026-01-03T23:25:19.009+0700	ERROR	handler/sales.go:120	Error decode request body to sales model: 	{"error": "EOF"}
+2026-01-03T23:25:19.017+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/sales", "Duration": "11.7313ms"}
+2026-01-03T23:25:38.531+0700	ERROR	handler/sales.go:120	Error decode request body to sales model: 	{"error": "EOF"}
+2026-01-03T23:25:38.533+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/sales", "Duration": "3.8486ms"}
+2026-01-03T23:25:56.927+0700	ERROR	repository/sales.go:171	Error commit db transaction: 
+2026-01-03T23:25:56.931+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/sales", "Duration": "48.1761ms"}
+2026-01-03T23:28:52.826+0700	ERROR	repository/sales.go:171	Error commit db transaction: 
+2026-01-03T23:28:52.837+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/sales", "Duration": "57.1529ms"}
+2026-01-03T23:33:56.066+0700	ERROR	repository/sales.go:171	Error commit db transaction: 
+2026-01-03T23:33:56.369+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/sales", "Duration": "1.0894993s"}
+2026-01-03T23:36:29.962+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/sales", "Duration": "148.1593ms"}
+2026-01-03T23:45:47.271+0700	ERROR	repository/sales.go:197	Error query create stock movement: 	{"error": "ERROR: null value in column \"created_by\" of relation \"stock_movements\" violates not-null constraint (SQLSTATE 23502)"}
+2026-01-03T23:45:47.291+0700	ERROR	service/sales.go:73	Error create sales service: 	{"error": "ERROR: null value in column \"created_by\" of relation \"stock_movements\" violates not-null constraint (SQLSTATE 23502)"}
+2026-01-03T23:45:47.294+0700	ERROR	handler/sales.go:135	Error handling create sales: 	{"error": "ERROR: null value in column \"created_by\" of relation \"stock_movements\" violates not-null constraint (SQLSTATE 23502)"}
+2026-01-03T23:45:47.295+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/sales", "Duration": "130.5773ms"}
+2026-01-03T23:47:34.457+0700	ERROR	repository/sales.go:197	Error query create stock movement: 	{"error": "ERROR: null value in column \"created_by\" of relation \"stock_movements\" violates not-null constraint (SQLSTATE 23502)"}
+2026-01-03T23:47:34.475+0700	ERROR	service/sales.go:73	Error create sales service: 	{"error": "ERROR: null value in column \"created_by\" of relation \"stock_movements\" violates not-null constraint (SQLSTATE 23502)"}
+2026-01-03T23:47:34.475+0700	ERROR	handler/sales.go:135	Error handling create sales: 	{"error": "ERROR: null value in column \"created_by\" of relation \"stock_movements\" violates not-null constraint (SQLSTATE 23502)"}
+2026-01-03T23:47:34.482+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/sales", "Duration": "142.4777ms"}
+2026-01-03T23:48:54.801+0700	ERROR	repository/sales.go:197	Error query create stock movement: 	{"error": "ERROR: null value in column \"created_by\" of relation \"stock_movements\" violates not-null constraint (SQLSTATE 23502)"}
+2026-01-03T23:48:54.802+0700	ERROR	service/sales.go:73	Error create sales service: 	{"error": "ERROR: null value in column \"created_by\" of relation \"stock_movements\" violates not-null constraint (SQLSTATE 23502)"}
+2026-01-03T23:48:54.803+0700	ERROR	handler/sales.go:135	Error handling create sales: 	{"error": "ERROR: null value in column \"created_by\" of relation \"stock_movements\" violates not-null constraint (SQLSTATE 23502)"}
+2026-01-03T23:48:54.804+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/sales", "Duration": "10.3529ms"}
+2026-01-03T23:50:29.493+0700	ERROR	repository/sales.go:197	Error query create stock movement: 	{"error": "ERROR: null value in column \"created_by\" of relation \"stock_movements\" violates not-null constraint (SQLSTATE 23502)"}
+2026-01-03T23:50:29.504+0700	ERROR	service/sales.go:73	Error create sales service: 	{"error": "ERROR: null value in column \"created_by\" of relation \"stock_movements\" violates not-null constraint (SQLSTATE 23502)"}
+2026-01-03T23:50:29.504+0700	ERROR	handler/sales.go:135	Error handling create sales: 	{"error": "ERROR: null value in column \"created_by\" of relation \"stock_movements\" violates not-null constraint (SQLSTATE 23502)"}
+2026-01-03T23:50:29.527+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/sales", "Duration": "183.7403ms"}
+2026-01-03T23:51:33.063+0700	ERROR	repository/sales.go:197	Error query create stock movement: 	{"error": "ERROR: null value in column \"recorded_by\" of relation \"stock_movements\" violates not-null constraint (SQLSTATE 23502)"}
+2026-01-03T23:51:33.064+0700	ERROR	service/sales.go:73	Error create sales service: 	{"error": "ERROR: null value in column \"recorded_by\" of relation \"stock_movements\" violates not-null constraint (SQLSTATE 23502)"}
+2026-01-03T23:51:33.064+0700	ERROR	handler/sales.go:135	Error handling create sales: 	{"error": "ERROR: null value in column \"recorded_by\" of relation \"stock_movements\" violates not-null constraint (SQLSTATE 23502)"}
+2026-01-03T23:51:33.065+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/sales", "Duration": "37.8661ms"}
+2026-01-04T00:06:34.595+0700	ERROR	repository/sales.go:199	Error query create stock movement: 	{"error": "ERROR: null value in column \"recorded_by\" of relation \"stock_movements\" violates not-null constraint (SQLSTATE 23502)"}
+2026-01-04T00:06:34.630+0700	ERROR	service/sales.go:76	Error create sales service: 	{"error": "ERROR: null value in column \"recorded_by\" of relation \"stock_movements\" violates not-null constraint (SQLSTATE 23502)"}
+2026-01-04T00:06:34.631+0700	ERROR	handler/sales.go:136	Error handling create sales: 	{"error": "ERROR: null value in column \"recorded_by\" of relation \"stock_movements\" violates not-null constraint (SQLSTATE 23502)"}
+2026-01-04T00:06:34.677+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/sales", "Duration": "429.2924ms"}

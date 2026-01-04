@@ -1,0 +1,9 @@
+2026-01-02T13:16:42.881+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses?page=1&limit=1", "Duration": "107.7485ms"}
+2026-01-02T13:16:52.686+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses?page=1&limit=2", "Duration": "13.8544ms"}
+2026-01-02T13:16:59.866+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses?page=1", "Duration": "3.3637ms"}
+2026-01-02T13:17:05.797+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses", "Duration": "4.2391ms"}
+2026-01-02T13:17:15.960+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses?all=true", "Duration": "2.1349ms"}
+2026-01-02T13:17:25.480+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses?page=1&limit=1", "Duration": "2.951ms"}
+2026-01-02T13:17:39.917+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses?all=true", "Duration": "1.0811ms"}
+2026-01-02T13:18:07.314+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/categories?all=true", "Duration": "74.4283ms"}
+2026-01-02T13:18:20.374+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/categories?page=1&limit=1", "Duration": "1.8466ms"}

@@ -1,0 +1,195 @@
+2026-01-01T16:58:10.270+0700	ERROR	service/auth.go:41	Error find user by email: 	{"error": "can't scan into dest[3] (col: deleted_at): cannot scan NULL into *time.Time"}
+2026-01-01T16:58:10.285+0700	INFO	middleware/logging.go:24	Activity route	{"Method": "POST", "URL": "/api/v1/login", "Duration": "168.876ms"}
+2026-01-01T17:02:01.111+0700	ERROR	service/auth.go:41	Error find user by email: 	{"error": "can't scan into dest[0] (col: id): cannot scan int4 (OID 23) in binary format into int"}
+2026-01-01T17:02:01.124+0700	INFO	middleware/logging.go:24	Activity route	{"Method": "POST", "URL": "/api/v1/login", "Duration": "125.3262ms"}
+2026-01-01T17:02:38.575+0700	ERROR	repository/session.go:42	Error query create session: 	{"error": "can't scan into dest[0] (col: token): cannot scan uuid (OID 2950) in binary format into uuid.UUID"}
+2026-01-01T17:02:38.577+0700	INFO	middleware/logging.go:24	Activity route	{"Method": "POST", "URL": "/api/v1/login", "Duration": "242.1591ms"}
+2026-01-01T17:04:28.465+0700	INFO	middleware/logging.go:24	Activity route	{"Method": "POST", "URL": "/api/v1/login", "Duration": "287.3349ms"}
+2026-01-01T17:10:28.427+0700	INFO	middleware/logging.go:24	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses", "Duration": "0s"}
+2026-01-01T17:15:13.595+0700	ERROR	middleware/auth.go:43	Error retrieve user info	{"error": "error retrieve user"}
+2026-01-01T17:15:13.597+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses", "Duration": "2.4759ms"}
+2026-01-01T17:16:18.039+0700	ERROR	middleware/auth.go:44	Error retrieve user info	{"error": "error retrieve user"}
+2026-01-01T17:16:18.042+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses", "Duration": "2.9292ms"}
+2026-01-01T17:17:10.716+0700	ERROR	repository/session.go:55	Error query validate token: 	{"error": "ERROR: column \"user_id\" does not exist (SQLSTATE 42703)"}
+2026-01-01T17:17:10.719+0700	ERROR	service/auth.go:106	Error validate token service: 	{"error": "ERROR: column \"user_id\" does not exist (SQLSTATE 42703)"}
+2026-01-01T17:17:10.719+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses", "Duration": "41.5033ms"}
+2026-01-01T17:20:29.131+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/login", "Duration": "192.3226ms"}
+2026-01-01T17:26:00.575+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/login", "Duration": "369.722ms"}
+2026-01-01T17:26:20.856+0700	ERROR	repository/session.go:55	Error query validate token: 	{"error": "ERROR: column \"user_id\" does not exist (SQLSTATE 42703)"}
+2026-01-01T17:26:20.859+0700	ERROR	service/auth.go:106	Error validate token service: 	{"error": "ERROR: column \"user_id\" does not exist (SQLSTATE 42703)"}
+2026-01-01T17:26:20.859+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses", "Duration": "16.1557ms"}
+2026-01-01T17:27:52.250+0700	ERROR	repository/session.go:55	Error query validate token: 	{"error": "no rows in result set"}
+2026-01-01T17:27:52.252+0700	ERROR	service/auth.go:106	Error validate token service: 	{"error": "no rows in result set"}
+2026-01-01T17:27:52.253+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses", "Duration": "25.3969ms"}
+2026-01-01T17:28:40.376+0700	ERROR	handler/warehouse.go:34	Error convert string to int: 	{"error": "strconv.Atoi: parsing \"\": invalid syntax"}
+2026-01-01T17:28:40.378+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses", "Duration": "20.3353ms"}
+2026-01-01T17:31:13.879+0700	ERROR	handler/warehouse.go:34	Error convert string to int: 	{"error": "strconv.Atoi: parsing \"\": invalid syntax"}
+2026-01-01T17:31:13.910+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses", "Duration": "68.8497ms"}
+2026-01-01T17:32:20.160+0700	ERROR	handler/warehouse.go:35	Error convert string to int: 	{"error": "strconv.Atoi: parsing \"\": invalid syntax"}
+2026-01-01T17:32:20.162+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses", "Duration": "16.4472ms"}
+2026-01-01T17:32:31.289+0700	ERROR	handler/warehouse.go:35	Error convert string to int: 	{"error": "strconv.Atoi: parsing \"\": invalid syntax"}
+2026-01-01T17:32:31.289+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses?all=true", "Duration": "4.1964ms"}
+2026-01-01T17:32:41.348+0700	ERROR	repository/warehouse.go:61	Error query get all warehouses: 	{"error": "ERROR: syntax error at or near \"$1\" (SQLSTATE 42601)"}
+2026-01-01T17:32:41.355+0700	ERROR	service/warehouse.go:35	Error get all warehouses service: 	{"error": "ERROR: syntax error at or near \"$1\" (SQLSTATE 42601)"}
+2026-01-01T17:32:41.356+0700	ERROR	handler/warehouse.go:46	Error handling get warehouses: 	{"error": "ERROR: syntax error at or near \"$1\" (SQLSTATE 42601)"}
+2026-01-01T17:32:41.357+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses?page=1", "Duration": "44.2519ms"}
+2026-01-01T17:37:53.719+0700	ERROR	repository/warehouse.go:61	Error query get all warehouses: 	{"error": "ERROR: syntax error at or near \"$1\" (SQLSTATE 42601)"}
+2026-01-01T17:37:53.720+0700	ERROR	service/warehouse.go:35	Error get all warehouses service: 	{"error": "ERROR: syntax error at or near \"$1\" (SQLSTATE 42601)"}
+2026-01-01T17:37:53.721+0700	ERROR	handler/warehouse.go:48	Error handling get warehouses: 	{"error": "ERROR: syntax error at or near \"$1\" (SQLSTATE 42601)"}
+2026-01-01T17:37:53.722+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses?page=1", "Duration": "40.9519ms"}
+2026-01-01T17:41:13.937+0700	ERROR	repository/warehouse.go:61	Error query get all warehouses: 	{"error": "expected 2 arguments, got 0"}
+2026-01-01T17:41:13.945+0700	ERROR	service/warehouse.go:35	Error get all warehouses service: 	{"error": "expected 2 arguments, got 0"}
+2026-01-01T17:41:13.945+0700	ERROR	handler/warehouse.go:48	Error handling get warehouses: 	{"error": "expected 2 arguments, got 0"}
+2026-01-01T17:41:13.967+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses?page=1", "Duration": "91.3157ms"}
+2026-01-01T17:43:08.605+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses?page=1", "Duration": "27.8927ms"}
+2026-01-01T17:43:28.769+0700	ERROR	handler/warehouse.go:36	Error convert string to int: 	{"error": "strconv.Atoi: parsing \"\": invalid syntax"}
+2026-01-01T17:43:28.777+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses", "Duration": "10.1319ms"}
+2026-01-01T17:43:39.501+0700	ERROR	handler/warehouse.go:61	Error convert string to int: 	{"error": "strconv.Atoi: parsing \"all=true\": invalid syntax"}
+2026-01-01T17:43:39.502+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses/all=true", "Duration": "1.9048ms"}
+2026-01-01T17:44:14.207+0700	ERROR	handler/warehouse.go:61	Error convert string to int: 	{"error": "strconv.Atoi: parsing \"all=true\": invalid syntax"}
+2026-01-01T17:44:14.208+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses/all=true", "Duration": "14.5983ms"}
+2026-01-01T17:44:18.983+0700	ERROR	handler/warehouse.go:36	Error convert string to int: 	{"error": "strconv.Atoi: parsing \"\": invalid syntax"}
+2026-01-01T17:44:18.983+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses?all=true", "Duration": "1.308ms"}
+2026-01-01T17:45:02.664+0700	ERROR	handler/warehouse.go:36	Error convert string to int: 	{"error": "strconv.Atoi: parsing \"\": invalid syntax"}
+2026-01-01T17:45:02.664+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses?all=true", "Duration": "12.7646ms"}
+2026-01-01T17:49:10.011+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses?all=true", "Duration": "98.2954ms"}
+2026-01-01T17:49:22.297+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses?page=1", "Duration": "2.3473ms"}
+2026-01-01T17:49:30.669+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses", "Duration": "3.3972ms"}
+2026-01-01T17:50:22.840+0700	ERROR	repository/warehouse.go:105	Error query create warehouse: 	{"error": "can't scan into dest[0] (col: id): cannot scan int4 (OID 23) in binary format into int"}
+2026-01-01T17:50:22.849+0700	ERROR	service/warehouse.go:77	Error create warehouse service: 	{"error": "can't scan into dest[0] (col: id): cannot scan int4 (OID 23) in binary format into int"}
+2026-01-01T17:50:22.849+0700	ERROR	handler/warehouse.go:107	Error handling create warehouse: 	{"error": "can't scan into dest[0] (col: id): cannot scan int4 (OID 23) in binary format into int"}
+2026-01-01T17:50:22.857+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/warehouses", "Duration": "99.0503ms"}
+2026-01-01T17:51:38.597+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/warehouses", "Duration": "112.8399ms"}
+2026-01-01T17:51:53.642+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses", "Duration": "11.5228ms"}
+2026-01-01T17:52:44.534+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "PUT", "URL": "/api/v1/warehouses/2", "Duration": "28.4386ms"}
+2026-01-01T17:53:14.714+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "DELETE", "URL": "/api/v1/warehouses/2", "Duration": "3.2905ms"}
+2026-01-01T21:28:49.845+0700	ERROR	handler/warehouse.go:92	Error decode request body to dto warehouse request: 	{"error": "EOF"}
+2026-01-01T21:28:49.869+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/warehouses", "Duration": "197.1619ms"}
+2026-01-01T21:29:45.350+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/warehouses/1", "Duration": "24.9101ms"}
+2026-01-01T21:29:50.797+0700	ERROR	handler/warehouse.go:92	Error decode request body to dto warehouse request: 	{"error": "EOF"}
+2026-01-01T21:29:50.799+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/warehouses", "Duration": "2.5638ms"}
+2026-01-01T21:30:30.506+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses/1", "Duration": "15.2051ms"}
+2026-01-01T21:30:36.215+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses/2", "Duration": "5.5594ms"}
+2026-01-01T21:30:41.760+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses/1", "Duration": "1.6901ms"}
+2026-01-01T21:30:45.598+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses/2", "Duration": "1.0874ms"}
+2026-01-01T21:30:50.479+0700	ERROR	repository/warehouse.go:85	Error not found warehouse: 	{"error": "no rows in result set"}
+2026-01-01T21:30:50.480+0700	ERROR	service/warehouse.go:65	Error get warehouse by id service: 	{"error": "warehouse not found"}
+2026-01-01T21:30:50.482+0700	ERROR	handler/warehouse.go:79	Error handling get warehouse by id: 	{"error": "warehouse not found"}
+2026-01-01T21:30:50.482+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses/3", "Duration": "5.235ms"}
+2026-01-01T21:35:20.647+0700	ERROR	repository/warehouse.go:85	Error not found warehouse: 	{"error": "no rows in result set"}
+2026-01-01T21:35:20.648+0700	ERROR	service/warehouse.go:65	Error get warehouse by id service: 	{"error": "warehouse not found"}
+2026-01-01T21:35:20.648+0700	ERROR	handler/warehouse.go:80	Error handling get warehouse by id: 	{"error": "warehouse not found"}
+2026-01-01T21:35:20.649+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses/3", "Duration": "92.5655ms"}
+2026-01-01T21:36:58.130+0700	ERROR	repository/warehouse.go:85	Error not found warehouse: 	{"error": "no rows in result set"}
+2026-01-01T21:36:58.140+0700	ERROR	service/warehouse.go:65	Error get warehouse by id service: 	{"error": "warehouse not found"}
+2026-01-01T21:36:58.141+0700	ERROR	handler/warehouse.go:81	Error handling get warehouse by id: 	{"error": "warehouse not found"}
+2026-01-01T21:36:58.152+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses/3", "Duration": "132.9618ms"}
+2026-01-01T21:38:29.546+0700	ERROR	repository/warehouse.go:85	Error not found warehouse: 	{"error": "no rows in result set"}
+2026-01-01T21:38:29.548+0700	ERROR	service/warehouse.go:65	Error get warehouse by id service: 	{"error": "warehouse not found"}
+2026-01-01T21:38:29.549+0700	ERROR	handler/warehouse.go:76	Error warehouse not found: 	{"error": "warehouse not found"}
+2026-01-01T21:38:29.549+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses/3", "Duration": "73.6945ms"}
+2026-01-01T21:40:13.180+0700	ERROR	repository/warehouse.go:85	Error not found warehouse: 	{"error": "no rows in result set"}
+2026-01-01T21:40:13.189+0700	ERROR	service/warehouse.go:65	Error get warehouse by id service: 	{"error": "warehouse not found"}
+2026-01-01T21:40:13.190+0700	ERROR	handler/warehouse.go:74	Error warehouse not found: 	{"error": "warehouse not found"}
+2026-01-01T21:40:13.199+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses/3", "Duration": "140.2261ms"}
+2026-01-01T21:40:19.839+0700	ERROR	handler/warehouse.go:66	Error convert string to int: 	{"error": "strconv.Atoi: parsing \"a\": invalid syntax"}
+2026-01-01T21:40:19.839+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses/a", "Duration": "1.3412ms"}
+2026-01-01T21:40:25.733+0700	ERROR	repository/warehouse.go:85	Error not found warehouse: 	{"error": "no rows in result set"}
+2026-01-01T21:40:25.733+0700	ERROR	service/warehouse.go:65	Error get warehouse by id service: 	{"error": "warehouse not found"}
+2026-01-01T21:40:25.733+0700	ERROR	handler/warehouse.go:74	Error warehouse not found: 	{"error": "warehouse not found"}
+2026-01-01T21:40:25.734+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses/3", "Duration": "1.8383ms"}
+2026-01-01T21:40:47.884+0700	ERROR	handler/warehouse.go:129	Error decode request body to dto warehouse request: 	{"error": "EOF"}
+2026-01-01T21:40:47.885+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "PUT", "URL": "/api/v1/warehouses/1", "Duration": "2.997ms"}
+2026-01-01T21:40:54.585+0700	ERROR	handler/warehouse.go:129	Error decode request body to dto warehouse request: 	{"error": "EOF"}
+2026-01-01T21:40:54.585+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "PUT", "URL": "/api/v1/warehouses/2", "Duration": "523.5µs"}
+2026-01-01T21:41:04.250+0700	ERROR	repository/warehouse.go:126	Error not found warehouse: 
+2026-01-01T21:41:04.250+0700	ERROR	service/warehouse.go:89	Error update warehouse service: 	{"error": "warehouse not found"}
+2026-01-01T21:41:04.250+0700	ERROR	handler/warehouse.go:144	Error warehouse not found: 	{"error": "warehouse not found"}
+2026-01-01T21:41:04.250+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "PUT", "URL": "/api/v1/warehouses/2", "Duration": "61.3344ms"}
+2026-01-01T21:41:16.154+0700	ERROR	repository/warehouse.go:149	Error not found warehouse: 
+2026-01-01T21:41:16.154+0700	ERROR	service/warehouse.go:98	Error delete warehouse service: 	{"error": "warehouse not found"}
+2026-01-01T21:41:16.155+0700	ERROR	handler/warehouse.go:170	Error warehouse not found: 	{"error": "warehouse not found"}
+2026-01-01T21:41:16.156+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "DELETE", "URL": "/api/v1/warehouses/3", "Duration": "5.6162ms"}
+2026-01-01T21:41:21.245+0700	ERROR	repository/warehouse.go:149	Error not found warehouse: 
+2026-01-01T21:41:21.246+0700	ERROR	service/warehouse.go:98	Error delete warehouse service: 	{"error": "warehouse not found"}
+2026-01-01T21:41:21.246+0700	ERROR	handler/warehouse.go:170	Error warehouse not found: 	{"error": "warehouse not found"}
+2026-01-01T21:41:21.247+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "DELETE", "URL": "/api/v1/warehouses/2", "Duration": "2.3314ms"}
+2026-01-01T21:41:25.305+0700	ERROR	handler/warehouse.go:162	Error convert string to int: 	{"error": "strconv.Atoi: parsing \"a\": invalid syntax"}
+2026-01-01T21:41:25.305+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "DELETE", "URL": "/api/v1/warehouses/a", "Duration": "1.8948ms"}
+2026-01-01T21:41:31.906+0700	ERROR	repository/warehouse.go:149	Error not found warehouse: 
+2026-01-01T21:41:31.907+0700	ERROR	service/warehouse.go:98	Error delete warehouse service: 	{"error": "warehouse not found"}
+2026-01-01T21:41:31.907+0700	ERROR	handler/warehouse.go:170	Error warehouse not found: 	{"error": "warehouse not found"}
+2026-01-01T21:41:31.908+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "DELETE", "URL": "/api/v1/warehouses/2", "Duration": "3.9576ms"}
+2026-01-01T21:58:34.692+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses", "Duration": "58.356ms"}
+2026-01-01T21:59:32.496+0700	ERROR	repository/warehouse.go:85	Error not found warehouse: 	{"error": "no rows in result set"}
+2026-01-01T21:59:32.498+0700	ERROR	service/warehouse.go:65	Error get warehouse by id service: 	{"error": "warehouse not found"}
+2026-01-01T21:59:32.499+0700	ERROR	handler/warehouse.go:74	Error warehouse not found: 	{"error": "warehouse not found"}
+2026-01-01T21:59:32.504+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses/3", "Duration": "9.9204ms"}
+2026-01-01T21:59:37.342+0700	ERROR	repository/warehouse.go:85	Error not found warehouse: 	{"error": "no rows in result set"}
+2026-01-01T21:59:37.342+0700	ERROR	service/warehouse.go:65	Error get warehouse by id service: 	{"error": "warehouse not found"}
+2026-01-01T21:59:37.343+0700	ERROR	handler/warehouse.go:74	Error warehouse not found: 	{"error": "warehouse not found"}
+2026-01-01T21:59:37.344+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses/2", "Duration": "2.9553ms"}
+2026-01-01T22:19:45.536+0700	ERROR	repository/warehouse.go:86	Error not found warehouse: 	{"error": "no rows in result set"}
+2026-01-01T22:19:45.544+0700	ERROR	service/warehouse.go:65	Error get warehouse by id service: 	{"error": "warehouse not found"}
+2026-01-01T22:19:45.546+0700	ERROR	handler/warehouse.go:74	Error warehouse not found: 	{"error": "warehouse not found"}
+2026-01-01T22:19:45.560+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses/2", "Duration": "133.7795ms"}
+2026-01-01T22:20:06.210+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses", "Duration": "44.065ms"}
+2026-01-01T22:22:54.069+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses", "Duration": "112.1008ms"}
+2026-01-01T22:37:22.652+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses/1", "Duration": "136.1462ms"}
+2026-01-01T22:43:55.542+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses/1", "Duration": "138.9593ms"}
+2026-01-01T22:44:07.458+0700	ERROR	repository/warehouse.go:86	Error not found warehouse: 	{"error": "no rows in result set"}
+2026-01-01T22:44:07.462+0700	ERROR	service/warehouse.go:65	Error get warehouse by id service: 	{"error": "warehouse not found"}
+2026-01-01T22:44:07.463+0700	ERROR	handler/warehouse.go:74	Error warehouse not found: 	{"error": "warehouse not found"}
+2026-01-01T22:44:07.464+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses/2", "Duration": "8.9209ms"}
+2026-01-01T22:44:15.399+0700	ERROR	repository/warehouse.go:86	Error not found warehouse: 	{"error": "no rows in result set"}
+2026-01-01T22:44:15.400+0700	ERROR	service/warehouse.go:65	Error get warehouse by id service: 	{"error": "warehouse not found"}
+2026-01-01T22:44:15.400+0700	ERROR	handler/warehouse.go:74	Error warehouse not found: 	{"error": "warehouse not found"}
+2026-01-01T22:44:15.401+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses/4", "Duration": "3.9619ms"}
+2026-01-01T22:45:08.744+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses", "Duration": "41.2426ms"}
+2026-01-01T22:45:21.914+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses/2", "Duration": "2.0136ms"}
+2026-01-01T22:46:04.887+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/warehouses", "Duration": "162.1644ms"}
+2026-01-01T22:46:42.810+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "PUT", "URL": "/api/v1/warehouses/2", "Duration": "35.3482ms"}
+2026-01-01T22:46:48.099+0700	ERROR	repository/warehouse.go:128	Error not found warehouse: 
+2026-01-01T22:46:48.099+0700	ERROR	service/warehouse.go:89	Error update warehouse service: 	{"error": "warehouse not found"}
+2026-01-01T22:46:48.103+0700	ERROR	handler/warehouse.go:143	Error warehouse not found: 	{"error": "warehouse not found"}
+2026-01-01T22:46:48.104+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "PUT", "URL": "/api/v1/warehouses/4", "Duration": "41.9229ms"}
+2026-01-01T22:46:53.377+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "DELETE", "URL": "/api/v1/warehouses/2", "Duration": "12.0501ms"}
+2026-01-01T23:17:40.533+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/categories", "Duration": "209.8008ms"}
+2026-01-01T23:18:33.350+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/categories", "Duration": "3.2514ms"}
+2026-01-01T23:19:38.407+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses?page=1", "Duration": "80.4649ms"}
+2026-01-01T23:22:38.001+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/categories?page=1", "Duration": "143.684ms"}
+2026-01-01T23:23:18.251+0700	ERROR	repository/category.go:86	Error not found category: 	{"error": "no rows in result set"}
+2026-01-01T23:23:18.254+0700	ERROR	service/category.go:65	Error get category by id service: 	{"error": "category not found"}
+2026-01-01T23:23:18.255+0700	ERROR	handler/category.go:74	Error category not found: 	{"error": "category not found"}
+2026-01-01T23:23:18.258+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/categories/1", "Duration": "16.4296ms"}
+2026-01-01T23:25:21.543+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/categories", "Duration": "64.3424ms"}
+2026-01-01T23:25:31.536+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/categories/1", "Duration": "63.5409ms"}
+2026-01-01T23:25:36.172+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/categories", "Duration": "28.7702ms"}
+2026-01-01T23:27:48.060+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "PUT", "URL": "/api/v1/categories/1", "Duration": "29.3832ms"}
+2026-01-01T23:28:10.430+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "DELETE", "URL": "/api/v1/categories/1", "Duration": "6.6483ms"}
+2026-01-01T23:28:17.058+0700	ERROR	repository/category.go:152	Error not found category: 
+2026-01-01T23:28:17.059+0700	ERROR	service/category.go:98	Error delete category service: 	{"error": "category not found"}
+2026-01-01T23:28:17.060+0700	ERROR	handler/category.go:169	Error category not found: 	{"error": "category not found"}
+2026-01-01T23:28:17.061+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "DELETE", "URL": "/api/v1/categories/2", "Duration": "4.984ms"}
+2026-01-01T23:28:25.358+0700	ERROR	repository/category.go:129	Error not found category: 
+2026-01-01T23:28:25.363+0700	ERROR	service/category.go:89	Error update category service: 	{"error": "category not found"}
+2026-01-01T23:28:25.363+0700	ERROR	handler/category.go:143	Error category not found: 	{"error": "category not found"}
+2026-01-01T23:28:25.364+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "PUT", "URL": "/api/v1/categories/1", "Duration": "7.1552ms"}
+2026-01-01T23:28:41.186+0700	ERROR	handler/category.go:91	Error decode request body to dto category request: 	{"error": "EOF"}
+2026-01-01T23:28:41.190+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/categories", "Duration": "6.825ms"}
+2026-01-01T23:28:53.903+0700	ERROR	repository/category.go:86	Error not found category: 	{"error": "no rows in result set"}
+2026-01-01T23:28:53.905+0700	ERROR	service/category.go:65	Error get category by id service: 	{"error": "category not found"}
+2026-01-01T23:28:53.907+0700	ERROR	handler/category.go:74	Error category not found: 	{"error": "category not found"}
+2026-01-01T23:28:53.907+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/categories/1", "Duration": "23.3848ms"}
+2026-01-01T23:35:32.848+0700	ERROR	repository/warehouse.go:86	Error not found warehouse: 	{"error": "no rows in result set"}
+2026-01-01T23:35:32.858+0700	ERROR	service/warehouse.go:65	Error get warehouse by id service: 	{"error": "warehouse not found"}
+2026-01-01T23:35:32.859+0700	ERROR	handler/warehouse.go:74	Error warehouse not found: 	{"error": "warehouse not found"}
+2026-01-01T23:35:32.873+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses/2", "Duration": "187.4322ms"}
+2026-01-01T23:35:51.005+0700	ERROR	handler/warehouse.go:66	Error convert string to int: 	{"error": "strconv.Atoi: parsing \"a\": invalid syntax"}
+2026-01-01T23:35:51.006+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses/a", "Duration": "2.7694ms"}
+2026-01-01T23:41:14.387+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses?page=1", "Duration": "75.183ms"}
+2026-01-01T23:46:45.167+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses?page=1", "Duration": "114.926ms"}
+2026-01-01T23:47:00.463+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses?page=1&limit=1", "Duration": "3.5205ms"}
+2026-01-01T23:47:12.881+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses?page=1&limit=1", "Duration": "1.8014ms"}
+2026-01-01T23:49:32.682+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses?page=1&limit=1", "Duration": "169.9773ms"}
+2026-01-01T23:49:47.134+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/warehouses?page=1&limit=1", "Duration": "3.1533ms"}

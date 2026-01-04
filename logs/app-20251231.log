@@ -1,0 +1,6 @@
+2025-12-31T06:00:53.654+0700	ERROR	service/auth.go:36	User not found: 	{"error": "no rows in result set"}
+2025-12-31T06:00:53.694+0700	ERROR	handler/auth.go:47	Error handling login user: 	{"error": "user not found"}
+2025-12-31T06:00:53.749+0700	INFO	middleware/logging.go:24	Activity route	{"Method": "POST", "URL": "/api/v1/login", "Duration": "655.6317ms"}
+2025-12-31T06:03:05.062+0700	ERROR	repository/session.go:41	Error query create session: 	{"error": "can't scan into dest[0] (col: token): cannot scan uuid (OID 2950) in binary format into string"}
+2025-12-31T06:09:34.350+0700	ERROR	repository/session.go:41	Error query create session: 	{"error": "can't scan into dest[0] (col: token): cannot scan uuid (OID 2950) in binary format into uuid.UUID"}
+2025-12-31T06:09:34.355+0700	INFO	middleware/logging.go:24	Activity route	{"Method": "POST", "URL": "/api/v1/register", "Duration": "281.2283ms"}
