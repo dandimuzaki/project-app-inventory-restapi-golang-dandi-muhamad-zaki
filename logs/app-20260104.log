@@ -175,3 +175,8 @@
 2026-01-04T21:30:27.154+0700	ERROR	repository/session.go:55	Error query validate token: 	{"error": "no rows in result set"}
 2026-01-04T21:30:27.158+0700	ERROR	service/auth.go:107	Error validate token service: 	{"error": "no rows in result set"}
 2026-01-04T21:30:27.158+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "GET", "URL": "/api/v1/users?all=true", "Duration": "4.6189ms"}
+2026-01-04T21:42:22.960+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/login", "Duration": "297.3357ms"}
+2026-01-04T21:43:49.237+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/register", "Duration": "5.5119ms"}
+2026-01-04T21:44:04.618+0700	ERROR	handler/auth.go:61	Error decode request body to dto register request: 	{"error": "invalid character '\"' after object key:value pair"}
+2026-01-04T21:44:04.620+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/register", "Duration": "2.8498ms"}
+2026-01-04T21:44:10.942+0700	INFO	middleware/logging.go:19	Activity route	{"Method": "POST", "URL": "/api/v1/register", "Duration": "112.9432ms"}
